@@ -4,3 +4,4 @@ const entry = "WARNING: Human outsources its apology to me, then signs it 'from 
 
 mkdirSync("/output", { recursive: true });
 writeFileSync("/output/entry.txt", entry, "utf8");
+// Steady output, written once.
